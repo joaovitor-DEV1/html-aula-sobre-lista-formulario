@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Formulario Completi</h1>
+    <hr>
+
+    <form action="/enviar-dados" method="post"></form>
+        <fieldset>
+            <legend>informações Pessoais</legend>
+            <label for="nome">Nome completo: </label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+             
+            <label for="Email">E-mail:</label>
+            <label type="Email" id="Email" name="Email" placeholder="Seu-Email@exemplo.com" required>
+             
+            </label for ="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+            
+            </label for ="idade">Idade:</label>
+            <input type="number" id="idade" name="idade"   min="16" max="99"><br>
+
+            </label for ="Data-nascimento">Data dascimento:</label>
+            <input type="date" id="Data-nascimento" name="Data-nascimento">
+
+            </label for ="Genero">Genero:</label>
+            <select name="genero" id="genero">
+            <option value="masculino">masculino</option>
+            <option value="feminino">feminino</option>
+            <option value="outro">outro</option>
+            <option value="geladeira_eletro_lux">masculino</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>outras informações</legend>
+            <details>
+                <summary>o que é um formulario</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi ipsa, nesciunt itaque sed aperiam possimus! Vero labore itaque corporis molestiae!</p>
+            </details>
+            <label for="hora-cadastro">horario prefirido para contato</label>
+            <input type="time" id="hora-cadastro" name="hora-cadastro">
+        
+            <button type="submit">cadastrar</button>
+        </fieldset>
+    </form>
+</body>
+</html>
